@@ -22,8 +22,8 @@ RDEPEND="
 	x11-misc/ly
 	video_cards_nvidia? ( media-libs/nvidia-vaapi-driver )
 
-	gui-apps/foot
 	gui-apps/xcolor
+	gui-terms/foot
 	media-gfx/feh
 	media-video/mpv
 	media-video/vlc
