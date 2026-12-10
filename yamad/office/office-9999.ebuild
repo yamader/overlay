@@ -17,6 +17,7 @@ RDEPEND="
 	app-text/typst
 	app-text/zathura
 	app-text/zathura-pdf-mupdf
+	app-text/zotero-bin
 	dev-tex/latexmk
 	dev-tex/tectonic
 	dev-texlive/texlive-games
