@@ -1,14 +1,14 @@
-# Copyright 2025 Gentoo Authors
+# Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=8
 
 inherit autotools udev
 
-DESCRIPTION="Library and utility to communicate with iBoot/iBSS of iOS devices via USB."
+DESCRIPTION="Library and utility to talk to iBoot/iBSS via USB"
 HOMEPAGE="
+	https://libimobiledevice.org/
 	https://github.com/libimobiledevice/libirecovery
-	https://libimobiledevice.org
 "
 SRC_URI="https://github.com/libimobiledevice/libirecovery/archive/${PV}/${P}.tar.gz"
 
@@ -18,18 +18,15 @@ KEYWORDS="~amd64"
 IUSE="static-libs +tools +udev"
 
 DEPEND="
-	app-pda/libimobiledevice-glue
-	virtual/libusb:1
-	tools? ( sys-libs/readline )
+	app-pda/libimobiledevice-glue:=
+	virtual/libusb:1=
+	tools? ( sys-libs/readline:= )
 "
 RDEPEND="
 	${DEPEND}
 	udev? ( virtual/udev )
 "
-
-PATCHES=(
-	"${FILESDIR}/${PN}-1.3.1-without-tools.patch"
-)
+BDEPEND="virtual/pkgconfig"
 
 src_prepare() {
 	default
