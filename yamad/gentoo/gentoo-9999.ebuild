@@ -21,6 +21,7 @@ RDEPEND="
 	app-portage/hackport
 	app-portage/iwdevtools
 	app-portage/pycargoebuild
+	app-portage/zig-recipe
 	dev-util/catalyst
 	dev-util/pkgcheck
 	dev-util/pkgdev
