@@ -14,9 +14,8 @@ SLOT="0"
 RDEPEND="
 	app-misc/wayland-utils
 	gui-apps/azote
-	gui-apps/grim
 	gui-apps/kanshi
-	gui-apps/slurp
+	gui-apps/prtscr
 	gui-apps/swaybg
 	gui-apps/swayidle
 	gui-apps/swaylock-effects
