@@ -1,0 +1,4 @@
+#!/bin/sh
+wayfreeze \
+	--hide-cursor \
+	--after-freeze-cmd 'grim -g "$(slurp -o)" -; killall -INT wayfreeze' || true
